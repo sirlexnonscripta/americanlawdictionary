@@ -11,35 +11,36 @@
 <meta property="og:title" content="American Law Dictionary: Bouvier's Law Dictionary, 1839&#8211;1848">
 <meta property="og:description" content="Search Bouvier's Law Dictionary online, from the editions of 1839, 1843 and 1848.">
 <meta property="og:url" content="https://americanlawdictionary.org/">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -12 24 24'%3E%3Crect x='-12' y='-12' width='24' height='24' fill='%230A0A0A'/%3E%3Cpath fill='%23C9A04A' d='M0,-10 L2.29,-3.16 9.51,-3.09 3.71,1.21 5.88,8.09 0,3.9 -5.88,8.09 -3.71,1.21 -9.51,-3.09 -2.29,-3.16Z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#16110f);--ink:light-dark(#1b1512,#ece4dc);--mute:light-dark(#6d625b,#a99c92);
---red:light-dark(#7a1712,#d4574c);--band:#5e110d;--bandink:#f6ece2;--gold:#d9b46a;
---line:light-dark(#e6dfd8,#2e2522);--hover:light-dark(#f6f1ec,#221a17);--sel:light-dark(#f3e6e2,#2f1d1a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;
+--bg:#0A0A0A;--ink:#F5F3EC;--mute:#B3AFA3;
+--red:#C9A04A;--band:#0A0A0A;--bandink:#F5F3EC;--gold:#C9A04A;--goldhi:#E2BC68;
+--line:rgba(201,160,74,.24);--hover:#141310;--sel:#1b1710}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;display:flex;flex-direction:column}
 .pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 header{background:var(--band);color:var(--bandink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 22px);padding-bottom:18px}
 .top{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;justify-content:space-between}
-h1{font:600 clamp(30px,4.4vw,46px)/1.05 'EB Garamond',Georgia,serif;margin:0;letter-spacing:.005em}
+h1{font:600 clamp(30px,4.4vw,46px)/1.05 'Cormorant Garamond','EB Garamond',Georgia,serif;margin:0;letter-spacing:.02em}
 .sub{font:italic 17px/1.3 'EB Garamond',Georgia,serif;color:var(--gold);margin-top:6px}
 form{flex:1 1 340px;max-width:520px;display:flex;flex-direction:column;gap:8px}
-.sbox{display:flex;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 0 rgba(0,0,0,.25)}
-#q{flex:1;border:0;padding:12px 14px;font:16px Inter,sans-serif;color:#1b1512;background:#fff;min-height:46px}
+.sbox{display:flex;background:#111110;border:1px solid rgba(201,160,74,.5);border-radius:8px;overflow:hidden}
+#q{flex:1;border:0;padding:12px 14px;font:16px Inter,sans-serif;color:#F5F3EC;background:#111110;min-height:46px}#q::placeholder{color:#8c8679}
 #q:focus{outline:none}.sbox:focus-within{outline:3px solid var(--gold);outline-offset:1px}
 .opts{display:flex;gap:18px;font-size:14px;color:var(--bandink);flex-wrap:wrap}
 .opts label{display:flex;gap:6px;align-items:center;cursor:pointer;min-height:32px}
 .opts input{accent-color:var(--gold);width:16px;height:16px}
-nav.az{background:var(--band);border-top:1px solid rgba(255,255,255,.12);padding-block:4px}
+nav.az{background:var(--band);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-block:4px}
 nav.az div{max-width:1240px;margin:0 auto;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 nav.az button{flex:none;background:none;border:0;color:var(--bandink);font:500 15px 'EB Garamond',serif;min-width:34px;min-height:40px;border-radius:6px;cursor:pointer}
-nav.az button:hover,nav.az button[aria-pressed=true]{background:rgba(255,255,255,.14);color:var(--gold)}
+nav.az button:hover,nav.az button[aria-pressed=true]{background:rgba(201,160,74,.14);color:var(--goldhi)}
 nav.az button:focus-visible{outline:2px solid var(--gold)}
-.note{background:light-dark(#fbf3df,#2a2216);color:light-dark(#5a4718,#e2cf9f);font-size:14px;padding-block:9px;border-bottom:1px solid var(--line)}
+.note{background:#111110;color:#d6c48f;font-size:14px;padding-block:9px;border-bottom:1px solid var(--line)}
 .note div{max-width:1240px;margin:0 auto}
 main{flex:1;min-height:0;max-width:1240px;width:100%;margin:0 auto;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:0}
 aside{border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0}
@@ -49,10 +50,10 @@ aside{border-right:1px solid var(--line);display:flex;flex-direction:column;min-
 #list button small{display:block;font:12.5px/1.35 Inter,sans-serif;color:var(--mute);margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #list button:hover{background:var(--hover)}#list button[aria-current=true]{background:var(--sel);box-shadow:inset 3px 0 0 var(--red)}
 #list button:focus-visible{outline:2px solid var(--red);outline-offset:-2px}
-#list mark,article mark{background:light-dark(#f6df9e,#6b5320);color:inherit;border-radius:2px}
+#list mark,article mark{background:rgba(201,160,74,.32);color:inherit;border-radius:2px}
 article{overflow-y:auto;padding:28px clamp(16px,4vw,56px) 64px}
 .wrap{max-width:700px}
-.hw{font:600 clamp(32px,4.6vw,48px)/1.05 'EB Garamond',Georgia,serif;margin:0 0 6px;color:var(--ink)}
+.hw{font:600 clamp(32px,4.6vw,48px)/1.05 'Cormorant Garamond','EB Garamond',Georgia,serif;margin:0 0 6px;color:var(--ink)}
 .src{font-size:13px;color:var(--mute);margin-bottom:22px}
 .sense{border-top:1px solid var(--line);padding-top:18px;margin-top:18px}
 .sense:first-of-type{border-top:0;padding-top:0;margin-top:0}
@@ -76,16 +77,17 @@ article{overflow-y:auto;padding:28px clamp(16px,4vw,56px) 64px}
 }
 @media(prefers-reduced-motion:no-preference){#list button,nav.az button{transition:background .12s}}
 .sitefoot{border-top:1px solid var(--line);font-size:13px;color:var(--mute);padding-block:12px}.sitefoot div{max-width:1240px;margin:0 auto}.sitefoot a{color:var(--red)}
+.brand{display:flex;align-items:center;gap:18px}.emblem{width:clamp(64px,7vw,84px);height:auto;flex:none;display:block}.emblem text{font-family:'Cormorant Garamond','EB Garamond',Georgia,serif;font-weight:700;font-size:80px;font-variant-numeric:oldstyle-nums;letter-spacing:-1px}
 </style>
 
 </head>
 <body>
 <header class="pad">
  <div class="top">
-  <div>
+  <div class="brand"><svg class="emblem" viewBox="-112 -112 224 224" role="img" aria-label="1776 encircled by thirteen stars"><defs><path id="star" d="M0,-10 L2.29,-3.16 9.51,-3.09 3.71,1.21 5.88,8.09 0,3.9 -5.88,8.09 -3.71,1.21 -9.51,-3.09 -2.29,-3.16Z"/></defs><g fill="#C9A04A"><use href="#star" transform="rotate(0) translate(0,-98) rotate(0)"/><use href="#star" transform="rotate(27.692) translate(0,-98) rotate(-27.692)"/><use href="#star" transform="rotate(55.385) translate(0,-98) rotate(-55.385)"/><use href="#star" transform="rotate(83.077) translate(0,-98) rotate(-83.077)"/><use href="#star" transform="rotate(110.769) translate(0,-98) rotate(-110.769)"/><use href="#star" transform="rotate(138.462) translate(0,-98) rotate(-138.462)"/><use href="#star" transform="rotate(166.154) translate(0,-98) rotate(-166.154)"/><use href="#star" transform="rotate(193.846) translate(0,-98) rotate(-193.846)"/><use href="#star" transform="rotate(221.538) translate(0,-98) rotate(-221.538)"/><use href="#star" transform="rotate(249.231) translate(0,-98) rotate(-249.231)"/><use href="#star" transform="rotate(276.923) translate(0,-98) rotate(-276.923)"/><use href="#star" transform="rotate(304.615) translate(0,-98) rotate(-304.615)"/><use href="#star" transform="rotate(332.308) translate(0,-98) rotate(-332.308)"/></g><text x="0" y="24" fill="#C9A04A" text-anchor="middle" textLength="148" lengthAdjust="spacingAndGlyphs">1776</text></svg><div>
    <h1>Bouvier's Law Dictionary</h1>
    <div class="sub">Blended text of the editions of 1839, 1843 &amp; 1848</div>
-  </div>
+  </div></div>
   <form id="f" role="search">
    <div class="sbox"><input id="q" type="search" placeholder="Search a word, e.g. commerce" autocomplete="off" aria-label="Search the dictionary"></div>
    <div class="opts">
