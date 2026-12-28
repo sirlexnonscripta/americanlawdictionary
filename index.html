@@ -79,6 +79,7 @@ article{overflow-y:auto;padding:28px clamp(16px,4vw,56px) 64px}
 .sitefoot{border-top:1px solid var(--line);font-size:13px;color:var(--mute);padding-block:12px}.sitefoot div{max-width:1240px;margin:0 auto}.sitefoot a{color:var(--red)}
 .brand{display:flex;align-items:center;gap:18px}.emblem{width:clamp(64px,7vw,84px);height:auto;flex:none;display:block}.emblem text{font-family:'Cormorant Garamond','EB Garamond',Georgia,serif;font-weight:700;font-size:68px;font-variant-numeric:oldstyle-nums;letter-spacing:-1px}
 .byline{font:500 11.5px/1.2 Inter,system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#B3AFA3;margin:6px 0 2px}.byline a{color:#C9A04A;text-decoration:none}.byline a:hover{color:#E2BC68;text-decoration:underline}
+nav.az a.mxlink{flex:none;margin-left:10px;color:var(--gold);font:500 15px 'EB Garamond',serif;text-decoration:none;display:inline-flex;align-items:center;padding:0 12px;min-height:40px;border-left:1px solid var(--line)}nav.az a.mxlink:hover{color:var(--goldhi)}
 </style>
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5512845611575463" crossorigin="anonymous"></script>
@@ -106,7 +107,7 @@ article{overflow-y:auto;padding:28px clamp(16px,4vw,56px) 64px}
  <aside><div class="count" id="count">Loading…</div><ul id="list"></ul></aside>
  <article id="art"><div id="load">Loading the dictionary…</div></article>
 </main>
-<footer class="pad sitefoot"><div><a href="/browse/">Browse A&#8211;Z</a> &#183; <a href="about.html">About</a> &#183; <a href="privacy.html">Privacy Policy</a> &#183; <a href="mailto:contact@americanlawdictionary.org">Contact</a> &#183; &#169; 2026 American Law Dictionary</div></footer>
+<footer class="pad sitefoot"><div><a href="/browse/">Browse A&#8211;Z</a> &#183; <a href="/maxims/">Maxims of Law</a> &#183; <a href="about.html">About</a> &#183; <a href="privacy.html">Privacy Policy</a> &#183; <a href="mailto:contact@americanlawdictionary.org">Contact</a> &#183; &#169; 2026 American Law Dictionary</div></footer>
 
 <script>
 {
@@ -129,7 +130,7 @@ async function boot(){
   if(!e){e={h,s,senses:[],text:null};bySlug.set(s,e);heads.push(e)}
   e.senses.push({p,v,pg});
  }
- $('#az').innerHTML=[...'ABCDEFGHIJKLMNOPQRSTUVWY'].map(l=>`<button type="button" data-l="${l}" aria-pressed="false">${l}</button>`).join('');
+ $('#az').innerHTML=[...'ABCDEFGHIJKLMNOPQRSTUVWY'].map(l=>`<button type="button" data-l="${l}" aria-pressed="false">${l}</button>`).join('')+'<a class="mxlink" href="/maxims/">Maxims of Law</a>';
  route();
 }
 function txt(e){return e.text??=e.senses.map(s=>strip(s.p.join(' '))).join(' ').toLowerCase()}
