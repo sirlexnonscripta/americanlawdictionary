@@ -81,6 +81,8 @@ article{overflow-y:auto;padding:28px clamp(16px,4vw,56px) 64px}
 .byline{font:500 11.5px/1.2 Inter,system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#B3AFA3;margin:6px 0 2px}.byline a{color:#C9A04A;text-decoration:none}.byline a:hover{color:#E2BC68;text-decoration:underline}
 nav.az a.mxlink{flex:none;margin-left:6px;white-space:nowrap;color:var(--gold);font:500 15px 'EB Garamond',serif;text-decoration:none;display:inline-flex;align-items:center;padding:0 12px;min-height:40px;border-left:1px solid var(--line)}nav.az a.mxlink:hover{color:var(--goldhi)}
 .sense .ed{text-align:right;font:13px Inter,sans-serif;color:var(--gold);margin:-4px 0 8px}
+nav.az a.mxlink.on{color:var(--ink);background:var(--sel);box-shadow:inset 0 -2px 0 var(--gold)}
+nav.az button{min-width:31px}nav.az a.mxlink{padding:0 9px;margin-left:3px}nav.az a.mxlink:first-of-type{margin-left:auto}
 </style>
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5512845611575463" crossorigin="anonymous"></script>
@@ -91,7 +93,6 @@ nav.az a.mxlink{flex:none;margin-left:6px;white-space:nowrap;color:var(--gold);f
   <div class="brand"><svg class="emblem" viewBox="-112 -112 224 224" role="img" aria-label="1776 encircled by thirteen stars"><defs><path id="star" d="M0,-10 L2.29,-3.16 9.51,-3.09 3.71,1.21 5.88,8.09 0,3.9 -5.88,8.09 -3.71,1.21 -9.51,-3.09 -2.29,-3.16Z"/></defs><g fill="#C9A04A"><use href="#star" transform="rotate(0) translate(0,-98) rotate(0) scale(1.4)"/><use href="#star" transform="rotate(27.692) translate(0,-98) rotate(-27.692) scale(1.4)"/><use href="#star" transform="rotate(55.385) translate(0,-98) rotate(-55.385) scale(1.4)"/><use href="#star" transform="rotate(83.077) translate(0,-98) rotate(-83.077) scale(1.4)"/><use href="#star" transform="rotate(110.769) translate(0,-98) rotate(-110.769) scale(1.4)"/><use href="#star" transform="rotate(138.462) translate(0,-98) rotate(-138.462) scale(1.4)"/><use href="#star" transform="rotate(166.154) translate(0,-98) rotate(-166.154) scale(1.4)"/><use href="#star" transform="rotate(193.846) translate(0,-98) rotate(-193.846) scale(1.4)"/><use href="#star" transform="rotate(221.538) translate(0,-98) rotate(-221.538) scale(1.4)"/><use href="#star" transform="rotate(249.231) translate(0,-98) rotate(-249.231) scale(1.4)"/><use href="#star" transform="rotate(276.923) translate(0,-98) rotate(-276.923) scale(1.4)"/><use href="#star" transform="rotate(304.615) translate(0,-98) rotate(-304.615) scale(1.4)"/><use href="#star" transform="rotate(332.308) translate(0,-98) rotate(-332.308) scale(1.4)"/></g><text x="0" y="20" fill="#C9A04A" text-anchor="middle" textLength="124" lengthAdjust="spacingAndGlyphs">1776</text></svg><div>
    <h1><a href="/" style="color:inherit;text-decoration:none">American Law Dictionary</a></h1>
    <div class="byline">by <a href="https://constitutionacademy.org">Constitution Academy</a></div>
-   <div class="sub">Black&#8217;s Law Dictionary: blended text of the first (1891) and second (1910) editions</div>
   </div></div>
   <form id="f" role="search">
    <div class="sbox"><input id="q" type="search" placeholder="Search Black's, e.g. commerce" autocomplete="off" aria-label="Search the dictionary"></div>
@@ -108,7 +109,7 @@ nav.az a.mxlink{flex:none;margin-left:6px;white-space:nowrap;color:var(--gold);f
  <aside><div class="count" id="count">Loading…</div><ul id="list"></ul></aside>
  <article id="art"><div id="load">Loading the dictionary…</div></article>
 </main>
-<footer class="pad sitefoot"><div><a href="/blacks/browse/">Browse A&#8211;Z</a> &#183; <a href="/">Bouvier&#8217;s Law Dictionary</a> &#183; <a href="/maxims/">Maxims of Law</a> &#183; <a href="/about.html">About</a> &#183; <a href="/privacy.html">Privacy Policy</a> &#183; <a href="mailto:contact@americanlawdictionary.org">Contact</a> &#183; &#169; 2026 American Law Dictionary</div></footer>
+<footer class="pad sitefoot"><div><a href="/blacks/browse/">Browse A&#8211;Z</a> &#183; <a href="/bouvier/">Bouvier&#8217;s Law Dictionary</a> &#183; <a href="/maxims/">Maxims of Law</a> &#183; <a href="/about.html">About</a> &#183; <a href="/privacy.html">Privacy Policy</a> &#183; <a href="mailto:contact@americanlawdictionary.org">Contact</a> &#183; &#169; 2026 American Law Dictionary</div></footer>
 
 <script>
 {
@@ -134,7 +135,8 @@ async function boot(){
   if(!e){e={h,s,senses:[],text:null};bySlug.set(s,e);heads.push(e)}
   e.senses.push({p,v,pg,tag});
  }
- $('#az').innerHTML=[...new Set(heads.map(L1))].sort().map(l=>`<button type="button" data-l="${l}" aria-pressed="false">${l}</button>`).join('')+'<a class="mxlink" href="/">Bouvier\u2019s Law Dictionary</a><a class="mxlink" href="/maxims/">Maxims of Law</a>';
+ $('#az').innerHTML=[...new Set(heads.map(L1))].sort().map(l=>`<button type="button" data-l="${l}" aria-pressed="false">${l}</button>`).join('')+'<a class="mxlink" href="/bouvier/">Bouvier\u2019s</a>'+'<a class="mxlink on" href="/blacks/" aria-current="page">Black\u2019s</a>'+'<a class="mxlink" href="/maxims/">Maxims</a>';
+ {const q0=new URLSearchParams(location.search).get('q');if(q0){$('#q').value=q0;letter=''}}
  route();
 }
 function txt(e){return e.text??=e.senses.map(s=>strip(s.p.join(' '))).join(' ').toLowerCase()}

@@ -71,3 +71,25 @@ nav.topics a span{font:13px Inter,sans-serif;color:var(--mute)}
 .essay blockquote footer{font-style:normal;color:var(--gold);margin-top:6px}
 .sense .ed{text-align:right;font:13px Inter,sans-serif;color:var(--gold);margin:-4px 0 6px}
 .also{font:15px Inter,sans-serif;margin:18px 0 0;padding:10px 14px;border:1px solid var(--line);border-radius:6px}
+.hero{padding:6px 0 8px}
+.hero .hw{font-size:clamp(32px,5vw,48px);margin:6px 0 12px}
+.tally{font:15px Inter,sans-serif;color:var(--mute);margin:0 0 18px}
+.tally b{font:600 26px 'Cormorant Garamond',serif;color:var(--goldhi);margin-right:4px}
+.tally span{margin:0 8px;color:var(--gold)}
+.hsearch{display:flex;gap:8px;flex-wrap:wrap}
+.hsearch input,.hsearch select{background:var(--panel);color:var(--ink);border:1px solid rgba(201,160,74,.5);border-radius:8px;padding:12px 14px;font:16px Inter,system-ui,sans-serif;min-height:48px}
+.hsearch input{flex:1 1 260px}.hsearch select{flex:0 1 auto}
+.hsearch button{background:var(--gold);color:#0A0A0A;border:0;border-radius:8px;padding:0 22px;font:600 16px Inter,sans-serif;min-height:48px;cursor:pointer}
+.hsearch button:hover{background:var(--goldhi)}
+.dicts{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:14px}
+.dict{border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.dict .dt{display:block;text-decoration:none}
+.dict .dt b{display:block;font:600 28px/1.15 'Cormorant Garamond',serif;color:var(--ink)}
+.dict .dt span{display:block;font:italic 17px 'EB Garamond',serif;color:var(--gold);margin-top:2px}
+.dict .dt:hover b{color:var(--goldhi)}
+.dict p{margin:10px 0 12px}
+.dl{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font:15px Inter,sans-serif}
+.dl .n{color:var(--mute);margin-right:6px}
+.dl a{color:var(--gold);border:1px solid var(--line);border-radius:6px;padding:6px 12px;text-decoration:none}
+.dl a:hover{border-color:var(--gold);color:var(--goldhi)}
+.tally em{font-style:normal;white-space:nowrap}
