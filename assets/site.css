@@ -69,3 +69,5 @@ nav.topics a:hover{border-color:var(--gold);color:var(--goldhi)}
 nav.topics a span{font:13px Inter,sans-serif;color:var(--mute)}
 .essay blockquote{margin:0 0 26px;padding:0 0 0 18px;border-left:3px solid var(--gold)}
 .essay blockquote footer{font-style:normal;color:var(--gold);margin-top:6px}
+.sense .ed{text-align:right;font:13px Inter,sans-serif;color:var(--gold);margin:-4px 0 6px}
+.also{font:15px Inter,sans-serif;margin:18px 0 0;padding:10px 14px;border:1px solid var(--line);border-radius:6px}
