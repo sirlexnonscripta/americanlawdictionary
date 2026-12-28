@@ -93,3 +93,14 @@ nav.topics a span{font:13px Inter,sans-serif;color:var(--mute)}
 .dl a{color:var(--gold);border:1px solid var(--line);border-radius:6px;padding:6px 12px;text-decoration:none}
 .dl a:hover{border-color:var(--gold);color:var(--goldhi)}
 .tally em{font-style:normal;white-space:nowrap}
+.tagline{font:500 clamp(18px,2vw,22px)/1.2 'Cormorant Garamond','EB Garamond',Georgia,serif;color:var(--ink);margin-top:12px}
+.tagline+.sub{margin-top:3px}
+nav.lib{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+nav.lib div{max-width:820px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+nav.lib a{display:block;padding:10px 14px;text-decoration:none;border-left:1px solid var(--line)}
+nav.lib a:last-child{border-right:1px solid var(--line)}
+nav.lib a b{display:block;font:600 17px/1.2 'Cormorant Garamond','EB Garamond',Georgia,serif;color:var(--gold)}
+nav.lib a span{display:block;font:12px/1.3 Inter,sans-serif;color:var(--mute);margin-top:2px}
+nav.lib a:hover{background:#141310}nav.lib a:hover b{color:var(--goldhi)}
+nav.lib a.on{background:#1b1710;box-shadow:inset 0 -3px 0 var(--gold)}nav.lib a.on b{color:var(--ink)}
+@media(max-width:760px){nav.lib a{padding:8px}nav.lib a b{font-size:14px}nav.lib a span{font-size:11px}}

@@ -83,6 +83,27 @@ nav.az a.mxlink{flex:none;margin-left:6px;white-space:nowrap;color:var(--gold);f
 .sense .ed{text-align:right;font:13px Inter,sans-serif;color:var(--gold);margin:-4px 0 8px}
 nav.az a.mxlink.on{color:var(--ink);background:var(--sel);box-shadow:inset 0 -2px 0 var(--gold)}
 nav.az button{min-width:31px}nav.az a.mxlink{padding:0 9px;margin-left:3px}nav.az a.mxlink:first-of-type{margin-left:auto}
+.tagline{font:500 clamp(19px,2vw,23px)/1.2 'Cormorant Garamond','EB Garamond',Georgia,serif;color:var(--ink);margin-top:14px}
+.tagline+.sub{margin-top:3px}
+nav.lib{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+nav.lib div{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+nav.lib a{display:block;padding:10px 16px;text-decoration:none;border-left:1px solid var(--line)}
+nav.lib a:last-child{border-right:1px solid var(--line)}
+nav.lib a b{display:block;font:600 18px/1.2 'Cormorant Garamond','EB Garamond',Georgia,serif;color:var(--gold)}
+nav.lib a span{display:block;font:12.5px/1.3 Inter,sans-serif;color:var(--mute);margin-top:2px}
+nav.lib a:hover{background:var(--hover)}nav.lib a:hover b{color:var(--goldhi)}
+nav.lib a.on{background:var(--sel);box-shadow:inset 0 -3px 0 var(--gold)}nav.lib a.on b{color:var(--ink)}
+.azs{display:flex;flex-wrap:wrap;gap:2px;padding:8px 10px;border-bottom:1px solid var(--line)}
+.azs button{flex:none;background:none;border:0;color:var(--bandink);font:500 15px 'EB Garamond',serif;width:28px;height:30px;border-radius:5px;cursor:pointer;padding:0}
+.azs button:hover,.azs button[aria-pressed=true]{background:rgba(201,160,74,.14);color:var(--goldhi)}
+.azs button:focus-visible{outline:2px solid var(--gold)}
+@media(max-width:760px){nav.lib a{padding:8px 8px}nav.lib a b{font-size:15px}nav.lib a span{font-size:11px}}
+.xs{border-top:1px solid var(--line);padding:12px 16px 16px;margin-top:6px}
+.xt{font:600 11.5px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:8px}
+.xh{font:600 13px Inter,sans-serif;color:var(--gold);margin:10px 0 2px}
+.xs a{display:block;color:var(--ink);font:15px/1.3 'EB Garamond',Georgia,serif;text-decoration:none;padding:5px 0}
+.xs a:hover{color:var(--goldhi)}.xs a small{display:block;font:12.5px/1.35 Inter,sans-serif;color:var(--mute)}
+.xs a.xall{font:13px Inter,sans-serif;color:var(--gold)}
 </style>
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5512845611575463" crossorigin="anonymous"></script>
@@ -93,6 +114,8 @@ nav.az button{min-width:31px}nav.az a.mxlink{padding:0 9px;margin-left:3px}nav.a
   <div class="brand"><svg class="emblem" viewBox="-112 -112 224 224" role="img" aria-label="1776 encircled by thirteen stars"><defs><path id="star" d="M0,-10 L2.29,-3.16 9.51,-3.09 3.71,1.21 5.88,8.09 0,3.9 -5.88,8.09 -3.71,1.21 -9.51,-3.09 -2.29,-3.16Z"/></defs><g fill="#C9A04A"><use href="#star" transform="rotate(0) translate(0,-98) rotate(0) scale(1.4)"/><use href="#star" transform="rotate(27.692) translate(0,-98) rotate(-27.692) scale(1.4)"/><use href="#star" transform="rotate(55.385) translate(0,-98) rotate(-55.385) scale(1.4)"/><use href="#star" transform="rotate(83.077) translate(0,-98) rotate(-83.077) scale(1.4)"/><use href="#star" transform="rotate(110.769) translate(0,-98) rotate(-110.769) scale(1.4)"/><use href="#star" transform="rotate(138.462) translate(0,-98) rotate(-138.462) scale(1.4)"/><use href="#star" transform="rotate(166.154) translate(0,-98) rotate(-166.154) scale(1.4)"/><use href="#star" transform="rotate(193.846) translate(0,-98) rotate(-193.846) scale(1.4)"/><use href="#star" transform="rotate(221.538) translate(0,-98) rotate(-221.538) scale(1.4)"/><use href="#star" transform="rotate(249.231) translate(0,-98) rotate(-249.231) scale(1.4)"/><use href="#star" transform="rotate(276.923) translate(0,-98) rotate(-276.923) scale(1.4)"/><use href="#star" transform="rotate(304.615) translate(0,-98) rotate(-304.615) scale(1.4)"/><use href="#star" transform="rotate(332.308) translate(0,-98) rotate(-332.308) scale(1.4)"/></g><text x="0" y="20" fill="#C9A04A" text-anchor="middle" textLength="124" lengthAdjust="spacingAndGlyphs">1776</text></svg><div>
    <h1><a href="/" style="color:inherit;text-decoration:none">American Law Dictionary</a></h1>
    <div class="byline">by <a href="https://constitutionacademy.org">Constitution Academy</a></div>
+   <div class="tagline">A free library of historical law dictionaries</div>
+   <div class="sub">Black&#8217;s Law Dictionary: blended text of the first (1891) and second (1910) editions</div>
   </div></div>
   <form id="f" role="search">
    <div class="sbox"><input id="q" type="search" placeholder="Search Black's, e.g. commerce" autocomplete="off" aria-label="Search the dictionary"></div>
@@ -103,13 +126,13 @@ nav.az button{min-width:31px}nav.az a.mxlink{padding:0 9px;margin-left:3px}nav.a
   </form>
  </div>
 </header>
-<nav class="az pad" aria-label="Browse by letter"><div id="az"></div></nav>
+<nav class="lib pad" aria-label="The library"><div><a href="/"><b>Bouvier&#8217;s Law Dictionary</b><span>1839 &#183; 1843 &#183; 1848 &#8212; 5,738 entries</span></a><a href="/blacks/" class="on" aria-current="page"><b>Black&#8217;s Law Dictionary</b><span>1891 &#183; 1910 &#8212; 19,212 entries</span></a><a href="/maxims/"><b>Maxims of Law</b><span>3,647 maxims, by topic</span></a></div></nav>
 <div class="note pad"><div>The entry text came from scans by OCR and has not been proofread, so expect typos. Check passages against the original page images before relying on them.</div></div>
 <main id="main">
- <aside><div class="count" id="count">Loading…</div><ul id="list"></ul></aside>
+ <aside><div id="az" class="azs" role="navigation" aria-label="Browse by letter"></div><div class="count" id="count">Loading…</div><ul id="list"></ul></aside>
  <article id="art"><div id="load">Loading the dictionary…</div></article>
 </main>
-<footer class="pad sitefoot"><div><a href="/blacks/browse/">Browse A&#8211;Z</a> &#183; <a href="/bouvier/">Bouvier&#8217;s Law Dictionary</a> &#183; <a href="/maxims/">Maxims of Law</a> &#183; <a href="/about.html">About</a> &#183; <a href="/privacy.html">Privacy Policy</a> &#183; <a href="mailto:contact@americanlawdictionary.org">Contact</a> &#183; &#169; 2026 American Law Dictionary</div></footer>
+<footer class="pad sitefoot"><div><a href="/blacks/browse/">Browse A&#8211;Z</a> &#183; <a href="/">Bouvier&#8217;s Law Dictionary</a> &#183; <a href="/maxims/">Maxims of Law</a> &#183; <a href="/about.html">About</a> &#183; <a href="/privacy.html">Privacy Policy</a> &#183; <a href="mailto:contact@americanlawdictionary.org">Contact</a> &#183; &#169; 2026 American Law Dictionary</div></footer>
 
 <script>
 {
@@ -135,7 +158,7 @@ async function boot(){
   if(!e){e={h,s,senses:[],text:null};bySlug.set(s,e);heads.push(e)}
   e.senses.push({p,v,pg,tag});
  }
- $('#az').innerHTML=[...new Set(heads.map(L1))].sort().map(l=>`<button type="button" data-l="${l}" aria-pressed="false">${l}</button>`).join('')+'<a class="mxlink" href="/bouvier/">Bouvier\u2019s</a>'+'<a class="mxlink on" href="/blacks/" aria-current="page">Black\u2019s</a>'+'<a class="mxlink" href="/maxims/">Maxims</a>';
+ $('#az').innerHTML=[...new Set(heads.map(L1))].sort().map(l=>`<button type="button" data-l="${l}" aria-pressed="false">${l}</button>`).join('');
  {const q0=new URLSearchParams(location.search).get('q');if(q0){$('#q').value=q0;letter=''}}
  route();
 }
@@ -153,11 +176,35 @@ function results(){
 }
 function hl(s,q){if(!q)return esc(s);const i=s.toLowerCase().indexOf(q);return i<0?esc(s):esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+q.length))+'</mark>'+esc(s.slice(i+q.length))}
 function ctx(e,q){const t=strip(e.senses.map(s=>s.p.join(' ')).join(' '));const i=t.toLowerCase().indexOf(q);if(i<0)return snippet(e);const a=Math.max(0,i-35);return(a?'…':'')+t.slice(a,i+55)}
+
+const XS=[{name:"Bouvier\u2019s Law Dictionary",short:"Bouvier\u2019s",url:"/heads.json",link:"/#",all:"/?q="},{name:"Maxims of Law",short:"the Maxims",url:"/maxims/maxims.json",max:1,all:"/maxims/?q="}];
+const xfold=s=>s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/æ/g,'ae').replace(/œ/g,'oe');
+function xload(x){return x.p??=fetch(x.url).then(r=>r.json()).then(d=>x.max?d.map(m=>[m[0],m[1],m[2],xfold(m[1]+' '+m[2])]):d.map(e=>[e[0],e[1],xfold(e[0])]))}
+let xtok=0;
+async function xsearch(q){
+ const tok=++xtok,old=document.getElementById('xs');if(old)old.remove();
+ if(q.length<2)return;
+ const parts=[];
+ for(const x of XS){
+  const d=await xload(x);if(tok!==xtok)return;
+  const f=xfold(q);let hits;
+  if(x.max){const w=f.split(/\s+/);hits=d.filter(m=>w.every(t=>m[3].includes(t)))}
+  else{const a=[],b=[];for(const e of d){if(e[2].startsWith(f))a.push(e);else if(e[2].includes(f))b.push(e)}hits=a.concat(b)}
+  if(!hits.length)continue;
+  const top=hits.slice(0,6).map(e=>x.max?`<a href="/maxims/${e[0]}.html">${e[1]?`<i>${esc(e[1])}</i><small>${esc(e[2])}</small>`:esc(e[2])}</a>`:`<a href="${x.link}${e[1]}">${esc(nice2(e[0]))}</a>`).join('');
+  parts.push(`<div class="xh">In ${x.name} · ${hits.length.toLocaleString()}</div>${top}<a class="xall" href="${x.all}${encodeURIComponent(q)}">See ${hits.length>6?'all '+hits.length.toLocaleString():'them'} in ${x.short} →</a>`);
+ }
+ if(!parts.length||tok!==xtok)return;
+ const li=document.createElement('li');li.id='xs';li.className='xs';li.innerHTML='<div class="xt">In the rest of the library</div>'+parts.join('');
+ $('#list').appendChild(li);
+}
+const nice2=h=>/[a-z]/.test(h)?h:h[0]+h.slice(1).toLowerCase();
 function drawList(){
  const q=$('#q').value.trim().toLowerCase(),r=results(),max=400;
  $('#count').textContent=q?`${r.length.toLocaleString()} result${r.length===1?'':'s'} for “${$('#q').value.trim()}”`:letter?`Letter ${letter} · ${r.length.toLocaleString()} headwords`:`${heads.length.toLocaleString()} headwords`;
  $('#list').innerHTML=r.slice(0,max).map(e=>`<li><button type="button" data-s="${e.s}" aria-current="${cur===e}">${hl(e.h,mode==='h'?q:q)}<small>${mode==='t'&&q?hl(ctx(e,q),q):esc(snippet(e))}</small></button></li>`).join('')+(r.length>max?`<li class="count">Showing the first ${max}. Narrow the search to see more.</li>`:'');
  document.querySelectorAll('#az button').forEach(b=>b.setAttribute('aria-pressed',String(!q&&b.dataset.l===letter)));
+ xsearch($('#q').value.trim());
 }
 function markIn(html,q){if(!q||q.length<2)return html;const re=new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi');return html.split(/(<[^>]+>)/).map(x=>x.startsWith('<')?x:x.replace(re,'<mark>$1</mark>')).join('')}
 function show(e){
