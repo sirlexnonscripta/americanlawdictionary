@@ -105,3 +105,6 @@ nav.lib a:hover{background:#141310}nav.lib a:hover b{color:var(--goldhi)}
 nav.lib a.on{background:#1b1710;box-shadow:inset 0 -3px 0 var(--gold)}nav.lib a.on b{color:var(--ink)}
 @media(max-width:760px){nav.lib a{padding:8px}nav.lib a b{font-size:14px}nav.lib a span{font-size:11px}}
 .tagline{text-transform:uppercase;letter-spacing:.08em;font-size:clamp(15px,1.7vw,19px)}
+.sense p.tr{margin:-4px 0 14px 22px;color:var(--mute)}
+nav.lib div{max-width:1000px;grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:760px){nav.lib div{grid-template-columns:repeat(2,minmax(0,1fr))}nav.lib a{border-bottom:1px solid var(--line)}}
