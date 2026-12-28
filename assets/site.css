@@ -104,3 +104,4 @@ nav.lib a span{display:block;font:12px/1.3 Inter,sans-serif;color:var(--mute);ma
 nav.lib a:hover{background:#141310}nav.lib a:hover b{color:var(--goldhi)}
 nav.lib a.on{background:#1b1710;box-shadow:inset 0 -3px 0 var(--gold)}nav.lib a.on b{color:var(--ink)}
 @media(max-width:760px){nav.lib a{padding:8px}nav.lib a b{font-size:14px}nav.lib a span{font-size:11px}}
+.tagline{text-transform:uppercase;letter-spacing:.08em;font-size:clamp(15px,1.7vw,19px)}
