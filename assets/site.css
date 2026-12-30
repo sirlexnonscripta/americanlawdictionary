@@ -113,3 +113,7 @@ nav.lib div{max-width:1000px;grid-template-columns:repeat(4,minmax(0,1fr))}
 .share a,.share button{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1px solid var(--line);border-radius:18px;background:none;color:var(--gold);font:14px Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}
 .share a:hover,.share button:hover{border-color:var(--gold);color:var(--goldhi)}
 .share .sh-native{display:none}.can-share .share .sh-native{display:inline-flex}
+.hwrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px}
+.hwrow>h1,.hwrow>h2{margin-bottom:0}
+.hwrow .share{margin:0;gap:6px;font-size:13px}
+.hwrow .share a,.hwrow .share button{min-height:32px;padding:0 11px;font-size:13px}
