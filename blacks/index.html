@@ -111,6 +111,11 @@ nav.lib a.on{background:var(--sel);box-shadow:inset 0 -3px 0 var(--gold)}nav.lib
 .xs a:hover{color:var(--goldhi)}.xs a small{display:block;font:12.5px/1.35 Inter,sans-serif;color:var(--mute)}
 .xs a.xall{font:13px Inter,sans-serif;color:var(--gold)}
 .tagline{text-transform:uppercase;letter-spacing:.08em;font-size:clamp(16px,1.7vw,20px)}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 4px;font:14px Inter,system-ui,sans-serif}
+.share>span{color:var(--mute);margin-right:4px}
+.share a,.share button{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1px solid var(--line);border-radius:18px;background:none;color:var(--gold);font:14px Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.share a:hover,.share button:hover{border-color:var(--gold);color:var(--goldhi)}
+.share .sh-native{display:none}.can-share .share .sh-native{display:inline-flex}
 </style>
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5512845611575463" crossorigin="anonymous"></script>
@@ -205,6 +210,7 @@ async function xsearch(q){
  $('#list').appendChild(li);
 }
 const nice2=h=>/[a-z]/.test(h)?h:h[0]+h.slice(1).toLowerCase();
+const shareBar=(url,t)=>{const u=encodeURIComponent(url),x=encodeURIComponent(t);return `<div class="share" data-url="${esc(url)}" data-title="${esc(t)}"><span>Share</span><button type="button" class="sh-native">Share…</button><a href="https://www.facebook.com/sharer/sharer.php?u=${u}" target="_blank" rel="noopener">Facebook</a><a href="https://x.com/intent/post?url=${u}&amp;text=${x}" target="_blank" rel="noopener">X</a><a href="mailto:?subject=${x}&amp;body=${u}">Email</a><button type="button" class="sh-copy">Copy link</button></div>`};
 function drawList(){
  const q=$('#q').value.trim().toLowerCase(),r=results(),max=400;
  $('#count').textContent=q?`${r.length.toLocaleString()} result${r.length===1?'':'s'} for “${$('#q').value.trim()}”`:letter?`Letter ${letter} · ${r.length.toLocaleString()} headwords`:`${heads.length.toLocaleString()} headwords`;
@@ -224,7 +230,7 @@ function show(e){
   <h2 class="hw">${esc(nice(e.h))}</h2>
   <div class="src">${esc(vols)} of the blended text</div>${body}
   <div class="see"><b>Nearby entries</b>${near.map(n=>`<button type="button" data-s="${n.s}">${esc(nice(n.h))}</button>`).join('')}</div>
-  <div class="tools"><button type="button" class="tool" id="rand">Random entry</button><a class="tool" href="/blacks/word/${e.s}.html">Page for this entry</a></div></div>`;
+  <div class="tools"><button type="button" class="tool" id="rand">Random entry</button><a class="tool" href="/blacks/word/${e.s}.html">Page for this entry</a></div>${shareBar('https://americanlawdictionary.org/blacks/word/'+e.s+'.html',nice(e.h)+': Black\u2019s Law Dictionary')}</div>`;
  $('#art').scrollTop=0;
  $('#main').classList.add('reading');
  if(innerWidth<=760)scrollTo(0,0);
@@ -250,4 +256,5 @@ boot().catch(err=>{$('#load').textContent='The dictionary could not load. Try re
 }
 </script>
 
+<script src="/assets/share.js" defer></script>
 </body></html>

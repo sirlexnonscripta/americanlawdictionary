@@ -108,3 +108,8 @@ nav.lib a.on{background:#1b1710;box-shadow:inset 0 -3px 0 var(--gold)}nav.lib a.
 .sense p.tr{margin:-4px 0 14px 22px;color:var(--mute)}
 nav.lib div{max-width:1000px;grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:760px){nav.lib div{grid-template-columns:repeat(2,minmax(0,1fr))}nav.lib a{border-bottom:1px solid var(--line)}}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:22px 0 4px;font:14px Inter,system-ui,sans-serif}
+.share>span{color:var(--mute);margin-right:4px}
+.share a,.share button{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1px solid var(--line);border-radius:18px;background:none;color:var(--gold);font:14px Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.share a:hover,.share button:hover{border-color:var(--gold);color:var(--goldhi)}
+.share .sh-native{display:none}.can-share .share .sh-native{display:inline-flex}
