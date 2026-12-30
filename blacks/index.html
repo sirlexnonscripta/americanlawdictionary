@@ -92,7 +92,7 @@ nav.az button{min-width:31px}nav.az a.mxlink{padding:0 9px;margin-left:3px}nav.a
 .tagline{font:500 clamp(19px,2vw,23px)/1.2 'Cormorant Garamond','EB Garamond',Georgia,serif;color:var(--ink);margin-top:14px}
 .tagline+.sub{margin-top:3px}
 nav.lib{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-nav.lib div{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+nav.lib div{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
 nav.lib a{display:block;padding:10px 16px;text-decoration:none;border-left:1px solid var(--line)}
 nav.lib a:last-child{border-right:1px solid var(--line)}
 nav.lib a b{display:block;font:600 18px/1.2 'Cormorant Garamond','EB Garamond',Georgia,serif;color:var(--gold)}
@@ -103,7 +103,7 @@ nav.lib a.on{background:var(--sel);box-shadow:inset 0 -3px 0 var(--gold)}nav.lib
 .azs button{flex:none;background:none;border:0;color:var(--bandink);font:500 15px 'EB Garamond',serif;width:28px;height:30px;border-radius:5px;cursor:pointer;padding:0}
 .azs button:hover,.azs button[aria-pressed=true]{background:rgba(201,160,74,.14);color:var(--goldhi)}
 .azs button:focus-visible{outline:2px solid var(--gold)}
-@media(max-width:760px){nav.lib div{grid-template-columns:repeat(2,minmax(0,1fr))}nav.lib a{border-bottom:1px solid var(--line)}nav.lib a{padding:8px 8px}nav.lib a b{font-size:15px}nav.lib a span{font-size:11px}}
+@media(max-width:760px){nav.lib div{grid-template-columns:repeat(2,minmax(0,1fr))}nav.lib a:last-child{grid-column:1/-1}nav.lib a{border-bottom:1px solid var(--line)}nav.lib a{padding:8px 8px}nav.lib a b{font-size:15px}nav.lib a span{font-size:11px}}
 .xs{border-top:1px solid var(--line);padding:12px 16px 16px;margin-top:6px}
 .xt{font:600 11.5px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:8px}
 .xh{font:600 13px Inter,sans-serif;color:var(--gold);margin:10px 0 2px}
@@ -141,13 +141,13 @@ nav.lib a.on{background:var(--sel);box-shadow:inset 0 -3px 0 var(--gold)}nav.lib
   </form>
  </div>
 </header>
-<nav class="lib pad" aria-label="The library"><div><a href="/"><b>Bouvier&#8217;s Law Dictionary</b><span>1839 &#183; 1843 &#183; 1848 &#8212; 5,889 entries</span></a><a href="/blacks/" class="on" aria-current="page"><b>Black&#8217;s Law Dictionary</b><span>1891 &#183; 1910 &#8212; 17,938 entries</span></a><a href="/jacob/"><b>Jacob&#8217;s Law Dictionary</b><span>1729 &#8212; 5,295 entries</span></a><a href="/maxims/"><b>Maxims of Law</b><span>3,647 maxims, by topic</span></a></div></nav>
+<nav class="lib pad" aria-label="The library"><div><a href="/"><b>Bouvier&#8217;s Law Dictionary</b><span>1839 &#183; 1843 &#183; 1848 &#8212; 5,889 entries</span></a><a href="/blacks/" class="on" aria-current="page"><b>Black&#8217;s Law Dictionary</b><span>1891 &#183; 1910 &#8212; 17,938 entries</span></a><a href="/jacob/"><b>Jacob&#8217;s Law Dictionary</b><span>1729 &#8212; 5,295 entries</span></a><a href="/cunningham/"><b>Cunningham&#8217;s Law Dictionary</b><span>1764 &#183; 1765 &#8212; 6,956 entries</span></a><a href="/maxims/"><b>Maxims of Law</b><span>3,647 maxims, by topic</span></a></div></nav>
 <div class="note pad"><div>The entry text came from scans by OCR and has not been proofread, so expect typos. Check passages against the original page images before relying on them.</div></div>
 <main id="main">
  <aside><div id="az" class="azs" role="navigation" aria-label="Browse by letter"></div><div class="count" id="count">Loading…</div><ul id="list"></ul></aside>
  <article id="art"><div id="load">Loading the dictionary…</div></article>
 </main>
-<footer class="pad sitefoot"><div><a href="/blacks/browse/">Browse A&#8211;Z</a> &#183; <a href="/">Bouvier&#8217;s Law Dictionary</a> &#183; <a href="/jacob/">Jacob&#8217;s Law Dictionary</a> &#183; <a href="/maxims/">Maxims of Law</a> &#183; <a href="/about.html">About</a> &#183; <a href="/privacy.html">Privacy Policy</a> &#183; <a href="mailto:contact@americanlawdictionary.org">Contact</a> &#183; &#169; 2026 American Law Dictionary</div></footer>
+<footer class="pad sitefoot"><div><a href="/blacks/browse/">Browse A&#8211;Z</a> &#183; <a href="/">Bouvier&#8217;s Law Dictionary</a> &#183; <a href="/jacob/">Jacob&#8217;s Law Dictionary</a> &#183; <a href="/cunningham/">Cunningham&#8217;s Law Dictionary</a> &#183; <a href="/maxims/">Maxims of Law</a> &#183; <a href="/about.html">About</a> &#183; <a href="/privacy.html">Privacy Policy</a> &#183; <a href="mailto:contact@americanlawdictionary.org">Contact</a> &#183; &#169; 2026 American Law Dictionary</div></footer>
 
 <script>
 {
@@ -192,7 +192,7 @@ function results(){
 function hl(s,q){if(!q)return esc(s);const i=s.toLowerCase().indexOf(q);return i<0?esc(s):esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+q.length))+'</mark>'+esc(s.slice(i+q.length))}
 function ctx(e,q){const t=strip(e.senses.map(s=>s.p.join(' ')).join(' '));const i=t.toLowerCase().indexOf(q);if(i<0)return snippet(e);const a=Math.max(0,i-35);return(a?'…':'')+t.slice(a,i+55)}
 
-const XS=[{name:"Bouvier\u2019s Law Dictionary",short:"Bouvier\u2019s",url:"/heads.json",link:"/#",all:"/?q="},{name:"Jacob\u2019s Law Dictionary",short:"Jacob\u2019s",url:"/jacob/heads.json",link:"/jacob/#",all:"/jacob/?q="},{name:"Maxims of Law",short:"the Maxims",url:"/maxims/maxims.json",max:1,all:"/maxims/?q="}];
+const XS=[{name:"Bouvier\u2019s Law Dictionary",short:"Bouvier\u2019s",url:"/heads.json",link:"/#",all:"/?q="},{name:"Jacob\u2019s Law Dictionary",short:"Jacob\u2019s",url:"/jacob/heads.json",link:"/jacob/#",all:"/jacob/?q="},{name:"Cunningham\u2019s Law Dictionary",short:"Cunningham\u2019s",url:"/cunningham/heads.json",link:"/cunningham/#",all:"/cunningham/?q="},{name:"Maxims of Law",short:"the Maxims",url:"/maxims/maxims.json",max:1,all:"/maxims/?q="}];
 const xfold=s=>s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/æ/g,'ae').replace(/œ/g,'oe');
 function xload(x){return x.p??=fetch(x.url).then(r=>r.json()).then(d=>x.max?d.map(m=>[m[0],m[1],m[2],xfold(m[1]+' '+m[2])]):d.map(e=>[e[0],e[1],xfold(e[0])]))}
 let xtok=0;
