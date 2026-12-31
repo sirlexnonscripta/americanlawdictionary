@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<sitemap><loc>https://americanlawdictionary.org/sitemap-dictionary.xml</loc><lastmod>2026-12-30</lastmod></sitemap>
-<sitemap><loc>https://americanlawdictionary.org/sitemap-blacks.xml</loc><lastmod>2026-12-30</lastmod></sitemap>
-<sitemap><loc>https://americanlawdictionary.org/sitemap-jacob.xml</loc><lastmod>2026-12-30</lastmod></sitemap>
-<sitemap><loc>https://americanlawdictionary.org/sitemap-cunningham.xml</loc><lastmod>2026-12-30</lastmod></sitemap>
-<sitemap><loc>https://americanlawdictionary.org/sitemap-maxims.xml</loc><lastmod>2026-12-30</lastmod></sitemap>
+<sitemap><loc>https://americanlawdictionary.org/sitemap-dictionary.xml</loc><lastmod>2026-12-31</lastmod></sitemap>
+<sitemap><loc>https://americanlawdictionary.org/sitemap-blacks.xml</loc><lastmod>2026-12-31</lastmod></sitemap>
+<sitemap><loc>https://americanlawdictionary.org/sitemap-jacob.xml</loc><lastmod>2026-12-31</lastmod></sitemap>
+<sitemap><loc>https://americanlawdictionary.org/sitemap-cunningham.xml</loc><lastmod>2026-12-31</lastmod></sitemap>
+<sitemap><loc>https://americanlawdictionary.org/sitemap-bouvier-1914.xml</loc><lastmod>2026-12-31</lastmod></sitemap>
+<sitemap><loc>https://americanlawdictionary.org/sitemap-maxims.xml</loc><lastmod>2026-12-31</lastmod></sitemap>
 </sitemapindex>
